@@ -1,0 +1,12 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhistcnt =2
+let g:netrw_dirhist_2='/home/rebort/Projects'
+let g:netrw_dirhist_1='/home/rebort/Projects/aosp-12'
+let g:netrw_dirhist_0='/home/rebort/Projects'
+let g:netrw_dirhist_9='/home/rebort/Projects/music-ai'
+let g:netrw_dirhist_8='/home/rebort/Projects'
+let g:netrw_dirhist_7='/home/rebort/Projects/av'
+let g:netrw_dirhist_6='/home/rebort/Projects'
+let g:netrw_dirhist_5='/local/mnt/workspace/Qualcomm/Hexagon_SDK/5.5.2.0/addons/audio/spf/libs/posal_utils/src'
+let g:netrw_dirhist_4='/local/mnt/workspace/Qualcomm/Hexagon_SDK/5.5.2.0/addons/audio/spf/libs/posal_utils'
+let g:netrw_dirhist_3='/local/mnt/workspace/Qualcomm/Hexagon_SDK/5.5.2.0/addons/audio/spf/libs'
